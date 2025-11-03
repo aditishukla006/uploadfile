@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830017088901",
+    "project_id": "uploadfile-72625",
+    "storage_bucket": "uploadfile-72625.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830017088901:android:a000d84f6c0415b4b868ec",
+        "android_client_info": {
+          "package_name": "com.example.uploadfile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzcNsorlDScMolq_hkDIaouqX_46jJ7GA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

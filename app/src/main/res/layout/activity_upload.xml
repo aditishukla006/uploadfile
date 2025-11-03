@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8E9"
+    tools:context=".UploadActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📤 Upload File"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="30dp" />
+
+]        <Button
+            android:id="@+id/btnPickFile"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Pick File"
+            android:backgroundTint="#66BB6A"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="10dp" />
+
+        <EditText
+            android:id="@+id/etFileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter file name (optional)"
+            android:layout_marginTop="20dp"
+            android:inputType="text"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Privacy:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPrivacy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/editbox_background" />
+
+        <EditText
+            android:id="@+id/etSharePhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Share with phone (optional)"
+            android:layout_marginTop="20dp"
+            android:inputType="phone"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text" />
+
+        <Button
+            android:id="@+id/btnUpload"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Upload File"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="30dp" />
+
+    </LinearLayout>
+</ScrollView>
